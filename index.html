@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PS Zone - Video Editing Agency</title>
+  <meta name="description" content="PS Zone — Professional video editing for YouTube, Reels, Shorts and Ads. Fast turnarounds, viral-focused edits and high-converting ad creatives." />
+  <meta name="theme-color" content="#0f1724" />
+  <link rel="icon" href="/favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config (optional tweaks)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'ps-purple': '#7c3aed',
+            'ps-dark': '#0b0b0d'
+          }
+        }
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"PS Zone",
+    "url":"https://example.com",
+    "logo":"https://example.com/logo.png",
+    "sameAs":[]
+  }
+  </script>
+</head>
+<body class="bg-black text-white font-sans antialiased">
+  <a class="sr-only focus:not-sr-only absolute left-2 top-2 bg-white text-black px-3 py-2 rounded focus:z-50" href="#main">Skip to content</a>
+
+  <header class="border-b border-gray-800">
+    <nav class="container mx-auto px-4 py-5 flex items-center justify-between" aria-label="Primary">
+      <a href="/" class="flex items-center gap-3" aria-label="PS Zone home">
+        <svg width="36" height="36" viewBox="0 0 24 24" class="text-ps-purple" aria-hidden="true" fill="currentColor">
+          <circle cx="12" cy="12" r="10" />
+        </svg>
+        <span class="text-2xl font-bold text-ps-purple">PS Zone</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-4">
+        <a href="#services" class="text-gray-300 hover:text-white">Services</a>
+        <a href="#pricing" class="text-gray-300 hover:text-white">Pricing</a>
+        <a href="#contact" class="text-gray-300 hover:text-white">Contact</a>
+        <a href="https://wa.me/91XXXXXXXXXX" class="ml-4 inline-block bg-ps-purple hover:bg-purple-600 px-4 py-2 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-ps-purple" aria-label="Contact on WhatsApp">WhatsApp</a>
+      </div>
+
+      <!-- Mobile menu trigger (non-functional placeholder) -->
+      <button class="md:hidden inline-flex items-center justify-center p-2 rounded-md bg-gray-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-ps-purple" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="container mx-auto px-4">
+    <!-- Hero -->
+    <section class="text-center py-20">
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-4">We Edit Videos That Go Viral 🚀</h1>
+      <p class="text-gray-400 max-w-2xl mx-auto mb-8">Professional video editing for YouTube, Reels, Shorts and high-converting ad creatives — fast turnaround and creator-first workflows.</p>
+      <div class="flex items-center justify-center gap-4">
+        <a href="#contact" class="inline-block bg-ps-purple px-6 py-3 rounded-xl text-lg font-medium focus:outline-none focus:ring-4 focus:ring-ps-purple/30">Get Started</a>
+        <a href="mailto:hello@example.com" class="inline-block bg-transparent border border-gray-700 px-6 py-3 rounded-xl text-sm text-gray-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-ps-purple">Email Us</a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16">
+      <h2 class="text-3xl font-bold text-center mb-10">Our Services</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <article class="bg-gray-900 p-6 rounded-2xl" aria-labelledby="svc-youtube">
+          <h3 id="svc-youtube" class="text-xl font-semibold mb-2">YouTube Editing</h3>
+          <p class="text-gray-300 mb-4">Full long-form production: cuts, color, sound design, and thumbnails.</p>
+          <ul class="text-gray-400 list-disc pl-5 space-y-1 mb-4">
+            <li>Story-driven edits</li>
+            <li>Color grading & audio mixing</li>
+            <li>Thumbnail + metadata advice</li>
+          </ul>
+          <a href="#contact" class="inline-block text-sm bg-ps-purple px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple">Start YouTube Edit</a>
+        </article>
+
+        <article class="bg-gray-900 p-6 rounded-2xl" aria-labelledby="svc-reels">
+          <h3 id="svc-reels" class="text-xl font-semibold mb-2">Reels / Shorts</h3>
+          <p class="text-gray-300 mb-4">Viral short-form edits tuned for retention and trends.</p>
+          <ul class="text-gray-400 list-disc pl-5 space-y-1 mb-4">
+            <li>Trend-savvy cuts</li>
+            <li>Captions & punchy hooks</li>
+            <li>Aspect conversion</li>
+          </ul>
+          <a href="#contact" class="inline-block text-sm bg-ps-purple px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple">Start Short Edit</a>
+        </article>
+
+        <article class="bg-gray-900 p-6 rounded-2xl" aria-labelledby="svc-ads">
+          <h3 id="svc-ads" class="text-xl font-semibold mb-2">Ads Editing</h3>
+          <p class="text-gray-300 mb-4">High-converting creatives with clear hooks and messaging.</p>
+          <ul class="text-gray-400 list-disc pl-5 space-y-1 mb-4">
+            <li>Multiple ad cuts</li>
+            <li>Platform-optimised formats</li>
+            <li>Performance-driven edits</li>
+          </ul>
+          <a href="#contact" class="inline-block text-sm bg-ps-purple px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple">Start Ad Creative</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-16 bg-gray-950 px-4 rounded-lg">
+      <h2 class="text-3xl font-bold text-center mb-10">Pricing</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="bg-gray-900 p-6 rounded-2xl text-center">
+          <h3 class="text-xl font-bold">Basic</h3>
+          <p class="text-2xl my-4">₹999</p>
+          <p class="text-gray-400 mb-4">Per Video</p>
+          <a href="#contact" class="inline-block bg-white text-black px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-ps-purple">Order Basic</a>
+        </div>
+
+        <div class="bg-ps-purple p-6 rounded-2xl text-center ring-4 ring-ps-purple/20">
+          <h3 class="text-xl font-bold">Pro</h3>
+          <p class="text-2xl my-4">₹2999</p>
+          <p class="text-gray-100 mb-4">Monthly — best for creators</p>
+          <a href="#contact" class="inline-block bg-black text-white px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white">Subscribe Pro</a>
+        </div>
+
+        <div class="bg-gray-900 p-6 rounded-2xl text-center">
+          <h3 class="text-xl font-bold">Agency</h3>
+          <p class="text-2xl my-4">Custom</p>
+          <p class="text-gray-400 mb-4">Contact us for volume pricing</p>
+          <a href="#contact" class="inline-block bg-ps-purple px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-ps-purple">Contact Sales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16">
+      <h2 class="text-3xl font-bold text-center mb-5">Contact Us</h2>
+      <p class="text-gray-400 text-center mb-6">Let's work together — tell us about your project or message us directly on WhatsApp.</p>
+
+      <div class="max-w-3xl mx-auto grid gap-8 md:grid-cols-2">
+        <form class="bg-gray-900 p-6 rounded-2xl" action="https://formspree.io/f/{your-id}" method="POST" aria-label="Contact form">
+          <label class="block mb-3">
+            <span class="text-sm text-gray-300">Name</span>
+            <input type="text" name="name" required class="mt-1 block w-full bg-transparent border border-gray-700 px-3 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple" />
+          </label>
+          <label class="block mb-3">
+            <span class="text-sm text-gray-300">Email</span>
+            <input type="email" name="email" required class="mt-1 block w-full bg-transparent border border-gray-700 px-3 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple" />
+          </label>
+          <label class="block mb-4">
+            <span class="text-sm text-gray-300">Message</span>
+            <textarea name="message" rows="4" required class="mt-1 block w-full bg-transparent border border-gray-700 px-3 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-ps-purple"></textarea>
+          </label>
+          <div class="flex gap-3">
+            <button type="submit" class="bg-ps-purple px-5 py-2 rounded-xl font-medium focus:outline-none focus:ring-4 focus:ring-ps-purple/30">Send Message</button>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20PS%20Zone%2C%20I%20need%20video%20editing%20help" class="inline-flex items-center bg-green-500 px-4 py-2 rounded-xl text-black font-medium hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-400">WhatsApp</a>
+          </div>
+        </form>
+
+        <div class="bg-gray-900 p-6 rounded-2xl flex flex-col justify-center">
+          <h3 class="text-lg font-semibold mb-2">Other ways to reach us</h3>
+          <p class="text-gray-400 mb-4">Phone: <a href="tel:+91XXXXXXXXXX" class="text-white underline">+91 XXXXXXXXXX</a></p>
+          <p class="text-gray-400 mb-4">Email: <a href="mailto:hello@example.com" class="text-white underline">hello@example.com</a></p>
+          <p class="text-gray-400">Typical response time: 6–24 hours</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center p-6 text-gray-500 border-t border-gray-800">
+    <div class="container mx-auto px-4">
+      <p>© 2026 PS Zone. All rights reserved.</p>
+      <p class="text-sm mt-2">Designed for creators — <a href="/terms" class="underline">Terms</a> • <a href="/privacy" class="underline">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
